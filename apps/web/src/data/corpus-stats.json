@@ -1,0 +1,26 @@
+{
+  "executable": 3525,
+  "windowed": 90,
+  "onDisk": 7410,
+  "quarantined": 3885,
+  "plugins": 97,
+  "playbookPacks": 65,
+  "playbooks": 90,
+  "marketplaceItems": 7597,
+  "categories": {
+    "application": 196,
+    "cloud": 409,
+    "data-exfil": 72,
+    "endpoint": 2478,
+    "identity": 283,
+    "network": 63,
+    "threat-anomaly": 24
+  },
+  "generatedFrom": [
+    "services/fusion/app/data/detection_ruleset.json",
+    "services/fusion/app/data/windowed_ruleset.json",
+    "marketplace/index.json",
+    "docs/detections/truth-table.md"
+  ],
+  "regenerateWith": "python3 scripts/generate_corpus_stats.py"
+}
